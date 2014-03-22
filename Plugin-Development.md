@@ -52,10 +52,10 @@ Below is an example of a simple plugin.
 
 The scrape method is expected to return an object with certain parameters. For a track to be recognized it MUST include an artist and a title. All other parameters are optional, but the more information the better. Below is a list of parameters that scroblr expects to receive from the `Plugin.scrape()` method.
 
-- {String} artist - The name of the artist
-- {String} title - The title of the track
-- {String} album - The name of the album that the track belongs to
-- {Boolean} stopped - Is the song currently stopped/paused? `true` or `false`
-- {Integer} duration - The duration of the song in milliseconds
-- {Integer} elapsed - How much of the song has played in milliseconds
-- {Float} percent - A number between 0 and 1, representing how much of the song has elapsed in percentage (i.e. 0.40)
+- {String} **artist** - The name of the artist
+- {String} **title** - The title of the track
+- {String} **album** - The name of the album that the track belongs to
+- {Boolean} **stopped** - Is the song currently stopped/paused? `true` or `false`
+- {Integer} **duration** - The duration of the song in milliseconds
+- {Integer} **elapsed** - How much of the song has played in milliseconds
+- {Float} **percent** - A number between 0 and 1, representing how much of the song has elapsed in percentage (i.e. 0.40)
