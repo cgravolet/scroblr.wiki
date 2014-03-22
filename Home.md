@@ -1,1 +1,2 @@
 1. [Setting up your development environment](https://github.com/cgravolet/scroblr/wiki/Setting-Up-Your-Development-Environment)
+2. [Plugin development](https://github.com/cgravolet/scroblr/wiki/Plugin-Development)
