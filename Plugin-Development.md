@@ -59,3 +59,8 @@ The scrape method is expected to return an object with certain parameters. For a
 - {Integer} **duration** - The duration of the song in milliseconds
 - {Integer} **elapsed** - How much of the song has played in milliseconds
 - {Float} **percent** - A number between 0 and 1, representing how much of the song has elapsed in percentage (i.e. 0.40)
+
+Most sites display duration and elapsed time in a format like "3:27", in order to convert that to milliseconds, you can use a utility function called `calculateDuration()` by requiring the `Utils.js` module that is defined in `src/js/modules/Utilities.js`.
+
+    var Utils = require("./modules/Utilities");
+    Utils.calculateDuration("1:23"); // 83000
