@@ -12,3 +12,35 @@ Plugins inherit from the `Plugin` object, and have the following methods and par
 - {Function} **initialize** - A method that will be called once when the plugin is activated (optional)
 - {Function} **scrape** - When the plugin is activated, this method is called every 5 seconds, it's purpose is to scrape the page for track information
 - {Function} **test** - This should return true or false whether the plugin should be activated or not, typically by testing the document location
+
+## In Practice
+
+Seeing is believing, below is an example of a simple plugin.
+
+   "use strict";
+
+    var $      = require("jquery");
+    var Plugin = require("../modules/Plugin");
+    var songza = Object.create(Plugin);
+
+    songza.init("songza", "Songza"); // name, displayName
+
+    songza.test = function () {
+        var domainTest = this.hostre.test(document.location.hostname);
+        var playerTest = $("#player").length > 0;
+
+        return domainTest && playerTest;
+    };
+
+    songza.scrape = function () {
+        var info = {
+            artist:  $("#player .szi-artist").text(),
+            percent: parseFloat($("#player .szi-progress .szi-bar").width() / $("#player .szi-progress").width()),
+            stopped: $("#player .player-play").css("display") === "none" ? false : true,
+            title:   $("#player .szi-title").text()
+        };
+
+        return info;
+    };
+
+    module.exports = songza;
