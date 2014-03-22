@@ -26,7 +26,7 @@ Seeing is believing, below is an example of a simple plugin.
     songza.init("songza", "Songza"); // name, displayName
 
     songza.test = function () {
-        var domainTest = this.hostre.test(document.location.hostname);
+        var domainTest = /songza\.com/i.test(document.location.hostname);
         var playerTest = $("#player").length > 0;
 
         return domainTest && playerTest;
