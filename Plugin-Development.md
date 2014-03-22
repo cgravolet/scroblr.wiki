@@ -17,7 +17,7 @@ Plugins inherit from the `Plugin` object, and have the following methods and par
 
 Seeing is believing, below is an example of a simple plugin.
 
-   "use strict";
+    "use strict";
 
     var $      = require("jquery");
     var Plugin = require("../modules/Plugin");
