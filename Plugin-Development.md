@@ -64,3 +64,7 @@ Most sites display duration and elapsed time in a format like "3:27", in order t
 
     var Utils = require("./modules/Utilities");
     Utils.calculateDuration("1:23"); // 83000
+
+## Example
+
+To see an example of a single commit that encompasses all the changes necessary to add support for a new site, see [commit 496a459a03143e19207f83458e08de68bc4d12cb](https://github.com/cgravolet/scroblr/commit/496a459a03143e19207f83458e08de68bc4d12cb)
