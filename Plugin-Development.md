@@ -21,7 +21,7 @@ Plugins inherit from the `Plugin` object, and have the following methods and par
 - {Function} **scrape** - When the plugin is activated, this method is called every 5 seconds, it's purpose is to scrape the page for track information
 - {Function} **test** - This should return true or false whether the plugin should be activated or not, typically by testing the document location
 
-Seeing is believing, below is an example of a simple plugin.
+Below is an example of a simple plugin.
 
     "use strict";
 
