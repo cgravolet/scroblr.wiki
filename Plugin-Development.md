@@ -53,3 +53,10 @@ The scrape method is expected to return an object with certain parameters. For a
 - {Integer} duration - The duration of the song in milliseconds
 - {Integer} elapsed - How much of the song has played in milliseconds
 - {Float} percent - A number between 0 and 1, representing how much of the song has elapsed in percentage (i.e. 0.40)
+
+## The Big Picture
+
+Whenever the user opens a new browser window, the extension will look at the URL and decide whether to inject the `bundle-content-script.js` file into the document or not. To determine this, the URL for the page must match one of the URL globs defined in the `manifest.json` file (i.e. `"*://*.beatsmusic.com/*"`).
+
+Once the content script is loaded, it will cycle through all of the plugins defined in `src/plugins/index.js` and run their `Plugin.test()` method. If the test method returns `true`, the plugin will be activated. During activation, if the plugin has a `Plugin.initialize()` method, it will be called, and then an interval will be created that will call the `Plugin.scrape()` method every 5 seconds for as long as the browser window is open.
+
