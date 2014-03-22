@@ -1,0 +1,1 @@
+All plugins are stored in the `src/js/plugins` directory and are referenced in `src/js/plugins/index.js`.
