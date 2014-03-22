@@ -8,7 +8,7 @@ All plugins are stored in the `src/js/plugins` directory and are referenced in `
 
 Whenever the user opens a new browser window, the extension will look at the URL and decide whether to inject the `bundle-content-script.js` file into the document or not. To determine this, the URL for the page must match one of the URL globs defined in the `manifest.json` file (i.e. `"*://*.beatsmusic.com/*"`).
 
-Once the content script is loaded, it will cycle through all of the plugins defined in `src/plugins/index.js` and run their `Plugin.test()` method. If the test method returns `true`, the plugin will be activated. During activation, if the plugin has a `Plugin.initialize()` method, it will be called, and then an interval will be created that will call the `Plugin.scrape()` method every 5 seconds for as long as the browser window is open.
+Once the content script is loaded, it will cycle through all of the plugins defined in `src/plugins/index.js` and run their `Plugin.test()` method. If the test method returns `true`, the plugin will be activated. During activation, if the plugin has a `Plugin.initialize()` method, it will be called, and then an interval will be created that will call the `Plugin.scrape()` method every 5 seconds for as long as that page is open.
 
 ## In Practice
 
