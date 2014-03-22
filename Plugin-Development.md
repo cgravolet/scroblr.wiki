@@ -12,7 +12,7 @@ Once the content script is loaded, it will cycle through all of the plugins defi
 
 ## In Practice
 
-Plugins inherit from the `Plugin` object, and have the following methods and parameters:
+Plugins inherit from the `Plugin` object which is defined in `src/js/modules/Plugin.js`, and have the following methods and parameters:
 
 - {String} **name** - The name of the plugin, preferably lowercase letters only (i.e. 'google')
 - {String} **displayName** - The full name of the plugin that will be displayed to the user (i.e. 'Google Play')
