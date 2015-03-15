@@ -16,3 +16,4 @@ The build process will create a `build` folder in the root directory of the proj
 
 To install the development copy of _scroblr_ for Chrome, go to Preferences->Extensions and make sure the 'Developer mode' checkbox is checked in the upper right corner. Click the 'Load unpacked extension...' button and navigate to your `scroblr/build/scroblr.chrome` directory and click 'Select'.
 
+__Tip:__ While developing, you can use the `grunt watch` command to run a process that will listen for changes to any JavaScript or CSS files and automatically run the build task for you.
