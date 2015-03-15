@@ -12,7 +12,7 @@ Now you're ready to clone the source code and build the project.
     $ npm install
     $ grunt build
 
-The build process will create a `build` directory in the root directory of the project. Inside of that directory are separate copies of the _scroblr_ extension, one for Chrome, and another for Safari.
+The build process will create a `build` folder in the root directory of the project. Inside of that directory are separate copies of the _scroblr_ extension, one for Chrome, and another for Safari.
 
 To install the development copy of _scroblr_ for Chrome, go to Preferences->Extensions and make sure the 'Developer mode' checkbox is checked in the upper right corner. Click the 'Load unpacked extension...' button and navigate to your `scroblr/build/scroblr.chrome` directory and click 'Select'.
 
