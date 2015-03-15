@@ -1,6 +1,6 @@
-In order to develop for _scroblr_, you will need to install and configure node.js. Instructions for installing node.js on your machine can be found at [http://nodejs.org](http://nodejs.org). _scroblr_ uses node for handling dependency management and executing tasks such as JavaScript pre-processing, minification, and linting.
+In order to develop for _scroblr_, you will need to install and configure node.js. Instructions for installing node.js on your machine can be found at [http://nodejs.org](http://nodejs.org). _scroblr_ uses node for handling dependencies with npm and executing tasks such as JavaScript pre-processing, minification, and linting.
 
-Once node is installed, you will need to globally install browserify and the grunt command-line interface. From a terminal, type the following commands.
+Once node is installed, you will need to globally install [browserify](http://browserify.org/) and the [grunt](http://gruntjs.com/) command-line interface. From a terminal, type the following commands.
 
     $ npm install -g browserify
     $ npm install -g grunt-cli
