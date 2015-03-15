@@ -2,7 +2,7 @@ All plugins are stored in the `src/js/plugins` directory and are referenced in `
 
 1. Should this plugin be active in the current browser window?
 2. Is a song being played in the current browser window?
-3. If so, give me as much information about the track as you can.
+3. If so, retrieve as many details about the track as possible (title, artist, duration, etc).
 
 ## The Big Picture
 
